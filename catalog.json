@@ -1,6 +1,3 @@
-Corrigido! O autor é **SKATERmaker**.
-
-```
 {
   "version": 1,
   "updatedAt": "2026-12-18",
@@ -13,9 +10,8 @@ Corrigido! O autor é **SKATERmaker**.
       "category": "SUV",
       "sizeMB": 5.35,
       "version": "1.0",
-      "previewUrl": "assets/tera.jpg",
+      "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/tera.jpg",
       "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Tera.rrbcar"
     }
   ]
 }
-```
