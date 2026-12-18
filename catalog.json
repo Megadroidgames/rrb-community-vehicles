@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-18",
+  "vehicles": [
+    {
+      "id": "Tera",
+      "name": "Tera",
+      "author": "Megadroidgames",
+      "description": "VW Tera convertido para .rrbcar.",
+      "category": "SUV",
+      "sizeMB": 5.35,
+      "version": "1.0",
+      "previewUrl": "assets/tera.jpg",
+      "downloadUrl": "https://raw.githubusercontent.com/Megadroidgames/rrb-community-vehicles/main/cars/Tera.rrbcar"
+    }
+  ]
+}
