@@ -58,17 +58,6 @@
       "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Brasilia.rrbcar"
     },
     {
-      "id": "Buffalo",
-      "name": "Buffalo",
-      "author": "SKATERmaker",
-      "description": "Buffalo convertido para .rrbcar.",
-      "category": "Carro",
-      "sizeMB": 0.5,
-      "version": "1.0",
-      "previewUrl": "",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Buffalo.rrbcar"
-    },
-    {
       "id": "Chevette",
       "name": "Chevette",
       "author": "SKATERmaker",
