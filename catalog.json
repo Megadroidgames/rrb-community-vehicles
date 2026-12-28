@@ -1,17 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "vehicles": [
     {
       "id": "2027 Lamborghini Revuelto SV",
       "name": "2027 Lamborghini Revuelto SV",
       "author": "SKATERmaker",
       "description": "2027 Lamborghini Revuelto SV convertido para .rrbcar.",
-      "category": "Carro",
+      "category": "Esportivo",
       "sizeMB": 12.96,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/2027%20Lamborghini%20Revuelto%20SV.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/2027%20Lamborghini%20Revuelto%20SV.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/2027%20Lamborghini%20Revuelto%20SV.rrbcar",
+      "mobileWeight": "pesado",
+      "triangles": 274752,
+      "meshes": 106,
+      "textures": 26
     },
     {
       "id": "Astra",
@@ -22,29 +26,41 @@
       "sizeMB": 2.66,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/Astra.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Astra.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Astra.rrbcar",
+      "mobileWeight": "leve",
+      "triangles": 51173,
+      "meshes": 80,
+      "textures": 25
     },
     {
       "id": "BMW M3 G80 2022",
       "name": "BMW M3 G80 2022",
       "author": "SKATERmaker",
       "description": "BMW M3 G80 2022 convertido para .rrbcar.",
-      "category": "Carro",
+      "category": "Esportivo",
       "sizeMB": 11.92,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/BMW%20M3%20G80%202022.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/BMW%20M3%20G80%202022.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/BMW%20M3%20G80%202022.rrbcar",
+      "mobileWeight": "pesado",
+      "triangles": 347542,
+      "meshes": 259,
+      "textures": 75
     },
     {
       "id": "22-bmw-m5-f90-2018-add-on",
       "name": "Bmw M5 F90 2018 Add On",
       "author": "SKATERmaker",
       "description": "Bmw M5 F90 2018 Add On convertido para .rrbcar.",
-      "category": "Carro",
+      "category": "Esportivo",
       "sizeMB": 13.06,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/22-bmw-m5-f90-2018-add-on.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/22-bmw-m5-f90-2018-add-on.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/22-bmw-m5-f90-2018-add-on.rrbcar",
+      "mobileWeight": "pesado",
+      "triangles": 456091,
+      "meshes": 195,
+      "textures": 37
     },
     {
       "id": "Brasilia",
@@ -55,7 +71,26 @@
       "sizeMB": 0.53,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/Brasilia.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Brasilia.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Brasilia.rrbcar",
+      "mobileWeight": "leve",
+      "triangles": 11287,
+      "meshes": 109,
+      "textures": 6
+    },
+    {
+      "id": "Buffalo",
+      "name": "Buffalo",
+      "author": "SKATERmaker",
+      "description": "Buffalo convertido para .rrbcar.",
+      "category": "Carro",
+      "sizeMB": 0.5,
+      "version": "1.0",
+      "previewUrl": "",
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Buffalo.rrbcar",
+      "mobileWeight": "leve",
+      "triangles": 13437,
+      "meshes": 90,
+      "textures": 3
     },
     {
       "id": "Chevette",
@@ -66,7 +101,11 @@
       "sizeMB": 5.78,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/Chevette.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Chevette.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Chevette.rrbcar",
+      "mobileWeight": "medio",
+      "triangles": 148452,
+      "meshes": 134,
+      "textures": 26
     },
     {
       "id": "32-chevette-sle-88-add-on",
@@ -77,7 +116,11 @@
       "sizeMB": 3.93,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/32-chevette-sle-88-add-on.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/32-chevette-sle-88-add-on.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/32-chevette-sle-88-add-on.rrbcar",
+      "mobileWeight": "medio",
+      "triangles": 142314,
+      "meshes": 114,
+      "textures": 18
     },
     {
       "id": "Chevrolet Celta GTA5",
@@ -88,7 +131,11 @@
       "sizeMB": 6.32,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/Chevrolet%20Celta%20GTA5.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Chevrolet%20Celta%20GTA5.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Chevrolet%20Celta%20GTA5.rrbcar",
+      "mobileWeight": "medio",
+      "triangles": 303058,
+      "meshes": 60,
+      "textures": 19
     },
     {
       "id": "07-chevrolet-corsa-1-6-1998-roda",
@@ -99,7 +146,11 @@
       "sizeMB": 8.25,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/07-chevrolet-corsa-1-6-1998-roda.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/07-chevrolet-corsa-1-6-1998-roda.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/07-chevrolet-corsa-1-6-1998-roda.rrbcar",
+      "mobileWeight": "pesado",
+      "triangles": 281807,
+      "meshes": 115,
+      "textures": 23
     },
     {
       "id": "28-chevrolet-corsa-mpfi-1998",
@@ -110,7 +161,11 @@
       "sizeMB": 14.58,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/28-chevrolet-corsa-mpfi-1998.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/28-chevrolet-corsa-mpfi-1998.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/28-chevrolet-corsa-mpfi-1998.rrbcar",
+      "mobileWeight": "pesado",
+      "triangles": 522503,
+      "meshes": 163,
+      "textures": 32
     },
     {
       "id": "Civic",
@@ -121,7 +176,11 @@
       "sizeMB": 15.06,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/Civic.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Civic.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Civic.rrbcar",
+      "mobileWeight": "pesado",
+      "triangles": 761207,
+      "meshes": 75,
+      "textures": 17
     },
     {
       "id": "Corolla",
@@ -132,7 +191,11 @@
       "sizeMB": 10.86,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/Corolla.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Corolla.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Corolla.rrbcar",
+      "mobileWeight": "pesado",
+      "triangles": 501223,
+      "meshes": 142,
+      "textures": 18
     },
     {
       "id": "02-corolla-2018-rebaixado-replace",
@@ -143,7 +206,11 @@
       "sizeMB": 14.73,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/02-corolla-2018-rebaixado-replace.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/02-corolla-2018-rebaixado-replace.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/02-corolla-2018-rebaixado-replace.rrbcar",
+      "mobileWeight": "pesado",
+      "triangles": 772284,
+      "meshes": 192,
+      "textures": 16
     },
     {
       "id": "Corolla2020",
@@ -154,7 +221,11 @@
       "sizeMB": 14.2,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/Corolla2020.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Corolla2020.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Corolla2020.rrbcar",
+      "mobileWeight": "pesado",
+      "triangles": 612232,
+      "meshes": 130,
+      "textures": 25
     },
     {
       "id": "Del Rey",
@@ -165,29 +236,41 @@
       "sizeMB": 0.26,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/Del%20Rey.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Del%20Rey.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Del%20Rey.rrbcar",
+      "mobileWeight": "leve",
+      "triangles": 5132,
+      "meshes": 87,
+      "textures": 5
     },
     {
       "id": "Duster",
       "name": "Duster",
       "author": "SKATERmaker",
       "description": "Duster convertido para .rrbcar.",
-      "category": "Carro",
+      "category": "SUV",
       "sizeMB": 7.7,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/Duster.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Duster.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Duster.rrbcar",
+      "mobileWeight": "medio",
+      "triangles": 242754,
+      "meshes": 97,
+      "textures": 25
     },
     {
       "id": "23-ferrari-458-italia-autovista",
       "name": "Ferrari 458 Italia Autovista",
       "author": "SKATERmaker",
       "description": "Ferrari 458 Italia Autovista convertido para .rrbcar.",
-      "category": "Carro",
+      "category": "Esportivo",
       "sizeMB": 20.52,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/23-ferrari-458-italia-autovista.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/23-ferrari-458-italia-autovista.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/23-ferrari-458-italia-autovista.rrbcar",
+      "mobileWeight": "pesado",
+      "triangles": 506873,
+      "meshes": 215,
+      "textures": 32
     },
     {
       "id": "Fiat 147",
@@ -198,7 +281,11 @@
       "sizeMB": 0.21,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/Fiat%20147.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Fiat%20147.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Fiat%20147.rrbcar",
+      "mobileWeight": "leve",
+      "triangles": 4810,
+      "meshes": 91,
+      "textures": 3
     },
     {
       "id": "12-fiat-palio-edx-1-0-mpi",
@@ -209,7 +296,11 @@
       "sizeMB": 12.16,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/12-fiat-palio-edx-1-0-mpi.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/12-fiat-palio-edx-1-0-mpi.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/12-fiat-palio-edx-1-0-mpi.rrbcar",
+      "mobileWeight": "pesado",
+      "triangles": 490598,
+      "meshes": 149,
+      "textures": 32
     },
     {
       "id": "29-fiat-uno-de-firma-2010",
@@ -220,7 +311,11 @@
       "sizeMB": 6.4,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/29-fiat-uno-de-firma-2010.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/29-fiat-uno-de-firma-2010.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/29-fiat-uno-de-firma-2010.rrbcar",
+      "mobileWeight": "medio",
+      "triangles": 119932,
+      "meshes": 82,
+      "textures": 19
     },
     {
       "id": "30-ford-escort-gl-1988-original",
@@ -231,7 +326,11 @@
       "sizeMB": 9.94,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/30-ford-escort-gl-1988-original.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/30-ford-escort-gl-1988-original.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/30-ford-escort-gl-1988-original.rrbcar",
+      "mobileWeight": "pesado",
+      "triangles": 387839,
+      "meshes": 118,
+      "textures": 26
     },
     {
       "id": "11-ford-escort-gl-1988-rebaixado",
@@ -242,18 +341,26 @@
       "sizeMB": 10.8,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/11-ford-escort-gl-1988-rebaixado.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/11-ford-escort-gl-1988-rebaixado.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/11-ford-escort-gl-1988-rebaixado.rrbcar",
+      "mobileWeight": "pesado",
+      "triangles": 420413,
+      "meshes": 131,
+      "textures": 31
     },
     {
       "id": "Fusca 1300",
       "name": "Fusca 1300",
-      "author": "SKATERmakerr",
+      "author": "SKATERmaker",
       "description": "Fusca 1300 convertido para .rrbcar.",
       "category": "Carro",
       "sizeMB": 24.21,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/Fusca%201300.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Fusca%201300.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Fusca%201300.rrbcar",
+      "mobileWeight": "pesado",
+      "triangles": 1003527,
+      "meshes": 205,
+      "textures": 42
     },
     {
       "id": "01-gol-bolinha-nas-rodas-track-field",
@@ -264,7 +371,11 @@
       "sizeMB": 8.09,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/01-gol-bolinha-nas-rodas-track-field.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/01-gol-bolinha-nas-rodas-track-field.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/01-gol-bolinha-nas-rodas-track-field.rrbcar",
+      "mobileWeight": "pesado",
+      "triangles": 373593,
+      "meshes": 116,
+      "textures": 20
     },
     {
       "id": "Gol G4",
@@ -275,7 +386,11 @@
       "sizeMB": 0.64,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/Gol%20G4.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Gol%20G4.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Gol%20G4.rrbcar",
+      "mobileWeight": "medio",
+      "triangles": 22567,
+      "meshes": 172,
+      "textures": 3
     },
     {
       "id": "16-gol-g5-rally-rebaixado",
@@ -286,7 +401,11 @@
       "sizeMB": 7.21,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/16-gol-g5-rally-rebaixado.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/16-gol-g5-rally-rebaixado.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/16-gol-g5-rally-rebaixado.rrbcar",
+      "mobileWeight": "medio",
+      "triangles": 245890,
+      "meshes": 89,
+      "textures": 10
     },
     {
       "id": "Gol quadrado",
@@ -297,7 +416,11 @@
       "sizeMB": 9.03,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/Gol%20quadrado.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Gol%20quadrado.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Gol%20quadrado.rrbcar",
+      "mobileWeight": "medio",
+      "triangles": 129512,
+      "meshes": 111,
+      "textures": 36
     },
     {
       "id": "26-golf-flash",
@@ -308,18 +431,26 @@
       "sizeMB": 4.45,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/26-golf-flash.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/26-golf-flash.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/26-golf-flash.rrbcar",
+      "mobileWeight": "medio",
+      "triangles": 185066,
+      "meshes": 104,
+      "textures": 22
     },
     {
       "id": "Golf GTI",
       "name": "Golf GTI",
       "author": "SKATERmaker",
       "description": "Golf GTI convertido para .rrbcar.",
-      "category": "Carro",
+      "category": "Esportivo",
       "sizeMB": 5.72,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/Golf%20GTI.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Golf%20GTI.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Golf%20GTI.rrbcar",
+      "mobileWeight": "medio",
+      "triangles": 207943,
+      "meshes": 112,
+      "textures": 9
     },
     {
       "id": "06-golf-sapao-do-dg-gameplays",
@@ -330,40 +461,56 @@
       "sizeMB": 8.42,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/06-golf-sapao-do-dg-gameplays.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/06-golf-sapao-do-dg-gameplays.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/06-golf-sapao-do-dg-gameplays.rrbcar",
+      "mobileWeight": "pesado",
+      "triangles": 344361,
+      "meshes": 127,
+      "textures": 21
     },
     {
       "id": "Hilux",
       "name": "Hilux",
       "author": "SKATERmaker",
       "description": "Hilux convertido para .rrbcar.",
-      "category": "Carro",
+      "category": "Picape",
       "sizeMB": 20.1,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/Hilux.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Hilux.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Hilux.rrbcar",
+      "mobileWeight": "pesado",
+      "triangles": 1127253,
+      "meshes": 156,
+      "textures": 17
     },
     {
       "id": "17-honda-hr-v-2024-add-on",
       "name": "Honda Hr V 2024 Add On",
       "author": "SKATERmaker",
       "description": "Honda Hr V 2024 Add On convertido para .rrbcar.",
-      "category": "Carro",
+      "category": "SUV",
       "sizeMB": 4.7,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/17-honda-hr-v-2024-add-on.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/17-honda-hr-v-2024-add-on.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/17-honda-hr-v-2024-add-on.rrbcar",
+      "mobileWeight": "medio",
+      "triangles": 124828,
+      "meshes": 63,
+      "textures": 12
     },
     {
       "id": "Hyundai Creta PMESP",
       "name": "Hyundai Creta PMESP",
       "author": "SKATERmaker",
       "description": "Hyundai Creta PMESP convertido para .rrbcar.",
-      "category": "Carro",
+      "category": "SUV",
       "sizeMB": 19.98,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/Hyundai%20Creta%20PMESP.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Hyundai%20Creta%20PMESP.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Hyundai%20Creta%20PMESP.rrbcar",
+      "mobileWeight": "pesado",
+      "triangles": 562955,
+      "meshes": 253,
+      "textures": 55
     },
     {
       "id": "Ka (previon)",
@@ -374,7 +521,11 @@
       "sizeMB": 0.23,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/Ka%20%28previon%29.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Ka%20%28previon%29.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Ka%20%28previon%29.rrbcar",
+      "mobileWeight": "leve",
+      "triangles": 4258,
+      "meshes": 82,
+      "textures": 4
     },
     {
       "id": "Ka (zr350)",
@@ -385,7 +536,11 @@
       "sizeMB": 0.39,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/Ka%20%28zr350%29.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Ka%20%28zr350%29.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Ka%20%28zr350%29.rrbcar",
+      "mobileWeight": "leve",
+      "triangles": 12130,
+      "meshes": 131,
+      "textures": 6
     },
     {
       "id": "Kadett (flash)",
@@ -396,29 +551,41 @@
       "sizeMB": 3.01,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/Kadett%20%28flash%29.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Kadett%20%28flash%29.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Kadett%20%28flash%29.rrbcar",
+      "mobileWeight": "medio",
+      "triangles": 113542,
+      "meshes": 133,
+      "textures": 11
     },
     {
       "id": "Kombi (sweeper)",
       "name": "Kombi (sweeper)",
       "author": "SKATERmaker",
       "description": "Kombi (sweeper) convertido para .rrbcar.",
-      "category": "Carro",
+      "category": "Van",
       "sizeMB": 0.95,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/Kombi%20%28sweeper%29.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Kombi%20%28sweeper%29.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Kombi%20%28sweeper%29.rrbcar",
+      "mobileWeight": "leve",
+      "triangles": 12719,
+      "meshes": 72,
+      "textures": 17
     },
     {
       "id": "18-lamborghini-temerario-2024-zacoe-add-on",
       "name": "Lamborghini Temerario 2024 Zacoe Add On",
       "author": "SKATERmaker",
       "description": "Lamborghini Temerario 2024 Zacoe Add On convertido para .rrbcar.",
-      "category": "Carro",
+      "category": "Esportivo",
       "sizeMB": 13.03,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/18-lamborghini-temerario-2024-zacoe-add-on.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/18-lamborghini-temerario-2024-zacoe-add-on.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/18-lamborghini-temerario-2024-zacoe-add-on.rrbcar",
+      "mobileWeight": "pesado",
+      "triangles": 327562,
+      "meshes": 135,
+      "textures": 33
     },
     {
       "id": "Maverick",
@@ -429,18 +596,26 @@
       "sizeMB": 0.17,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/Maverick.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Maverick.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Maverick.rrbcar",
+      "mobileWeight": "leve",
+      "triangles": 5174,
+      "meshes": 86,
+      "textures": 3
     },
     {
       "id": "25-mercedes-benz-cls-6-3-amg",
       "name": "Mercedes Benz Cls 6 3 Amg",
       "author": "SKATERmaker",
       "description": "Mercedes Benz Cls 6 3 Amg convertido para .rrbcar.",
-      "category": "Carro",
+      "category": "Esportivo",
       "sizeMB": 7.18,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/25-mercedes-benz-cls-6-3-amg.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/25-mercedes-benz-cls-6-3-amg.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/25-mercedes-benz-cls-6-3-amg.rrbcar",
+      "mobileWeight": "medio",
+      "triangles": 230596,
+      "meshes": 132,
+      "textures": 27
     },
     {
       "id": "04-monza-tubarao-gls-1996-na-fixa",
@@ -451,29 +626,41 @@
       "sizeMB": 4.95,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/04-monza-tubarao-gls-1996-na-fixa.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/04-monza-tubarao-gls-1996-na-fixa.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/04-monza-tubarao-gls-1996-na-fixa.rrbcar",
+      "mobileWeight": "medio",
+      "triangles": 191836,
+      "meshes": 120,
+      "textures": 23
     },
     {
       "id": "19-nissan-gt-r-nismo-2015",
       "name": "Nissan Gt R Nismo 2015",
       "author": "SKATERmaker",
       "description": "Nissan Gt R Nismo 2015 convertido para .rrbcar.",
-      "category": "Carro",
+      "category": "Esportivo",
       "sizeMB": 6.87,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/19-nissan-gt-r-nismo-2015.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/19-nissan-gt-r-nismo-2015.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/19-nissan-gt-r-nismo-2015.rrbcar",
+      "mobileWeight": "pesado",
+      "triangles": 252942,
+      "meshes": 188,
+      "textures": 39
     },
     {
       "id": "20-nissan-skyline-gt-r-bnr34",
       "name": "Nissan Skyline Gt R Bnr34",
       "author": "SKATERmaker",
       "description": "Nissan Skyline Gt R Bnr34 convertido para .rrbcar.",
-      "category": "Carro",
+      "category": "Esportivo",
       "sizeMB": 4.82,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/20-nissan-skyline-gt-r-bnr34.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/20-nissan-skyline-gt-r-bnr34.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/20-nissan-skyline-gt-r-bnr34.rrbcar",
+      "mobileWeight": "medio",
+      "triangles": 157469,
+      "meshes": 91,
+      "textures": 13
     },
     {
       "id": "Opala",
@@ -484,7 +671,11 @@
       "sizeMB": 20.32,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/Opala.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Opala.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Opala.rrbcar",
+      "mobileWeight": "pesado",
+      "triangles": 1287437,
+      "meshes": 79,
+      "textures": 21
     },
     {
       "id": "Parati",
@@ -495,7 +686,11 @@
       "sizeMB": 2.38,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/Parati.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Parati.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Parati.rrbcar",
+      "mobileWeight": "medio",
+      "triangles": 36043,
+      "meshes": 178,
+      "textures": 35
     },
     {
       "id": "05-peugeot-207-na-fixa-com-som",
@@ -506,51 +701,71 @@
       "sizeMB": 6.66,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/05-peugeot-207-na-fixa-com-som.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/05-peugeot-207-na-fixa-com-som.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/05-peugeot-207-na-fixa-com-som.rrbcar",
+      "mobileWeight": "pesado",
+      "triangles": 305224,
+      "meshes": 132,
+      "textures": 17
     },
     {
       "id": "policia",
       "name": "policia",
       "author": "SKATERmaker",
       "description": "policia convertido para .rrbcar.",
-      "category": "Carro",
+      "category": "Polícia",
       "sizeMB": 7.9,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/policia.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/policia.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/policia.rrbcar",
+      "mobileWeight": "pesado",
+      "triangles": 383535,
+      "meshes": 110,
+      "textures": 18
     },
     {
       "id": "33-ram-2500-cummins-custom-lifted-2014",
       "name": "Ram 2500 Cummins Custom Lifted 2014",
       "author": "SKATERmaker",
       "description": "Ram 2500 Cummins Custom Lifted 2014 convertido para .rrbcar.",
-      "category": "Carro",
+      "category": "Picape",
       "sizeMB": 17.58,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/33-ram-2500-cummins-custom-lifted-2014.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/33-ram-2500-cummins-custom-lifted-2014.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/33-ram-2500-cummins-custom-lifted-2014.rrbcar",
+      "mobileWeight": "pesado",
+      "triangles": 508399,
+      "meshes": 109,
+      "textures": 31
     },
     {
       "id": "24-range-rover-evoque",
       "name": "Range Rover Evoque",
       "author": "SKATERmaker",
       "description": "Range Rover Evoque convertido para .rrbcar.",
-      "category": "Carro",
+      "category": "SUV",
       "sizeMB": 11.43,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/24-range-rover-evoque.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/24-range-rover-evoque.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/24-range-rover-evoque.rrbcar",
+      "mobileWeight": "pesado",
+      "triangles": 252489,
+      "meshes": 191,
+      "textures": 57
     },
     {
       "id": "S10",
       "name": "S10",
       "author": "SKATERmaker",
       "description": "S10 convertido para .rrbcar.",
-      "category": "Carro",
+      "category": "Picape",
       "sizeMB": 8.15,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/S10.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/S10.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/S10.rrbcar",
+      "mobileWeight": "pesado",
+      "triangles": 310810,
+      "meshes": 100,
+      "textures": 25
     },
     {
       "id": "Sandero (cadrona)",
@@ -561,7 +776,11 @@
       "sizeMB": 3.47,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/Sandero%20%28cadrona%29.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Sandero%20%28cadrona%29.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Sandero%20%28cadrona%29.rrbcar",
+      "mobileWeight": "medio",
+      "triangles": 140362,
+      "meshes": 55,
+      "textures": 18
     },
     {
       "id": "Santana",
@@ -572,7 +791,11 @@
       "sizeMB": 7.46,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/Santana.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Santana.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Santana.rrbcar",
+      "mobileWeight": "pesado",
+      "triangles": 200826,
+      "meshes": 190,
+      "textures": 57
     },
     {
       "id": "03-santana-nas-rodas-volcano-strong",
@@ -583,29 +806,41 @@
       "sizeMB": 9.51,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/03-santana-nas-rodas-volcano-strong.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/03-santana-nas-rodas-volcano-strong.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/03-santana-nas-rodas-volcano-strong.rrbcar",
+      "mobileWeight": "pesado",
+      "triangles": 452708,
+      "meshes": 136,
+      "textures": 23
     },
     {
       "id": "Saveiro",
       "name": "Saveiro",
       "author": "SKATERmaker",
       "description": "Saveiro convertido para .rrbcar.",
-      "category": "Carro",
+      "category": "Picape",
       "sizeMB": 10.2,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/Saveiro.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Saveiro.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Saveiro.rrbcar",
+      "mobileWeight": "pesado",
+      "triangles": 438508,
+      "meshes": 216,
+      "textures": 31
     },
     {
       "id": "09-saveiro-g5-cross-rebaixada-com-som",
       "name": "Saveiro G5 Cross Rebaixada Com Som",
       "author": "SKATERmaker",
       "description": "Saveiro G5 Cross Rebaixada Com Som convertido para .rrbcar.",
-      "category": "Carro",
+      "category": "Picape",
       "sizeMB": 14.35,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/09-saveiro-g5-cross-rebaixada-com-som.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/09-saveiro-g5-cross-rebaixada-com-som.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/09-saveiro-g5-cross-rebaixada-com-som.rrbcar",
+      "mobileWeight": "pesado",
+      "triangles": 690432,
+      "meshes": 146,
+      "textures": 22
     },
     {
       "id": "Siena",
@@ -616,18 +851,26 @@
       "sizeMB": 3.29,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/Siena.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Siena.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Siena.rrbcar",
+      "mobileWeight": "leve",
+      "triangles": 76673,
+      "meshes": 65,
+      "textures": 21
     },
     {
       "id": "Strada",
       "name": "Strada",
       "author": "SKATERmaker",
       "description": "Strada convertido para .rrbcar.",
-      "category": "Carro",
+      "category": "Picape",
       "sizeMB": 7.46,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/Strada.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Strada.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Strada.rrbcar",
+      "mobileWeight": "medio",
+      "triangles": 246298,
+      "meshes": 96,
+      "textures": 30
     },
     {
       "id": "Tera",
@@ -638,29 +881,41 @@
       "sizeMB": 5.35,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/tera.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Tera.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Tera.rrbcar",
+      "mobileWeight": "medio",
+      "triangles": 177925,
+      "meshes": 86,
+      "textures": 10
     },
     {
       "id": "Toro",
       "name": "Toro",
       "author": "SKATERmaker",
       "description": "Toro convertido para .rrbcar.",
-      "category": "Carro",
+      "category": "Picape",
       "sizeMB": 7.04,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/Toro.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Toro.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Toro.rrbcar",
+      "mobileWeight": "pesado",
+      "triangles": 393387,
+      "meshes": 92,
+      "textures": 19
     },
     {
       "id": "21-toyota-supra-add-on",
       "name": "Toyota Supra Add On",
       "author": "SKATERmaker",
       "description": "Toyota Supra Add On convertido para .rrbcar.",
-      "category": "Carro",
+      "category": "Esportivo",
       "sizeMB": 6.9,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/21-toyota-supra-add-on.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/21-toyota-supra-add-on.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/21-toyota-supra-add-on.rrbcar",
+      "mobileWeight": "medio",
+      "triangles": 225110,
+      "meshes": 147,
+      "textures": 53
     },
     {
       "id": "Uno",
@@ -671,7 +926,11 @@
       "sizeMB": 7.36,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/Uno.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Uno.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Uno.rrbcar",
+      "mobileWeight": "medio",
+      "triangles": 209035,
+      "meshes": 125,
+      "textures": 29
     },
     {
       "id": "VIRTUS",
@@ -682,7 +941,11 @@
       "sizeMB": 13.31,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/VIRTUS.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/VIRTUS.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/VIRTUS.rrbcar",
+      "mobileWeight": "pesado",
+      "triangles": 366819,
+      "meshes": 173,
+      "textures": 37
     },
     {
       "id": "Volkswagen Fox 2008",
@@ -693,7 +956,11 @@
       "sizeMB": 16.04,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/Volkswagen%20Fox%202008.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Volkswagen%20Fox%202008.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Volkswagen%20Fox%202008.rrbcar",
+      "mobileWeight": "pesado",
+      "triangles": 540281,
+      "meshes": 185,
+      "textures": 37
     },
     {
       "id": "31-volkswagen-gol-g4-rallye",
@@ -704,7 +971,11 @@
       "sizeMB": 18.61,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/31-volkswagen-gol-g4-rallye.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/31-volkswagen-gol-g4-rallye.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/31-volkswagen-gol-g4-rallye.rrbcar",
+      "mobileWeight": "pesado",
+      "triangles": 749774,
+      "meshes": 174,
+      "textures": 25
     },
     {
       "id": "Volkswagen GOL GL 1.8",
@@ -715,7 +986,11 @@
       "sizeMB": 6.18,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/Volkswagen%20GOL%20GL%201.8.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Volkswagen%20GOL%20GL%201.8.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Volkswagen%20GOL%20GL%201.8.rrbcar",
+      "mobileWeight": "medio",
+      "triangles": 202177,
+      "meshes": 82,
+      "textures": 21
     },
     {
       "id": "10-volkswagen-jetta-2-0-2012-stock",
@@ -726,18 +1001,26 @@
       "sizeMB": 15.47,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/10-volkswagen-jetta-2-0-2012-stock.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/10-volkswagen-jetta-2-0-2012-stock.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/10-volkswagen-jetta-2-0-2012-stock.rrbcar",
+      "mobileWeight": "pesado",
+      "triangles": 800013,
+      "meshes": 167,
+      "textures": 16
     },
     {
       "id": "14-volkswagen-nivus-200-tsi",
       "name": "Volkswagen Nivus 200 Tsi",
       "author": "SKATERmaker",
       "description": "Volkswagen Nivus 200 Tsi convertido para .rrbcar.",
-      "category": "Carro",
+      "category": "SUV",
       "sizeMB": 11.7,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/14-volkswagen-nivus-200-tsi.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/14-volkswagen-nivus-200-tsi.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/14-volkswagen-nivus-200-tsi.rrbcar",
+      "mobileWeight": "pesado",
+      "triangles": 419990,
+      "meshes": 148,
+      "textures": 13
     },
     {
       "id": "27-volkswagen-parati-surf-1-8-turbo",
@@ -748,7 +1031,11 @@
       "sizeMB": 17.14,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/27-volkswagen-parati-surf-1-8-turbo.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/27-volkswagen-parati-surf-1-8-turbo.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/27-volkswagen-parati-surf-1-8-turbo.rrbcar",
+      "mobileWeight": "pesado",
+      "triangles": 515969,
+      "meshes": 195,
+      "textures": 26
     },
     {
       "id": "13-volkswagen-parati-track-field-2007-original",
@@ -759,29 +1046,41 @@
       "sizeMB": 13.93,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/13-volkswagen-parati-track-field-2007-original.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/13-volkswagen-parati-track-field-2007-original.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/13-volkswagen-parati-track-field-2007-original.rrbcar",
+      "mobileWeight": "pesado",
+      "triangles": 496754,
+      "meshes": 190,
+      "textures": 47
     },
     {
       "id": "08-volkswagen-saveiro-summer-97-som-roda",
       "name": "Volkswagen Saveiro Summer 97 Som Roda",
       "author": "SKATERmaker",
       "description": "Volkswagen Saveiro Summer 97 Som Roda convertido para .rrbcar.",
-      "category": "Carro",
+      "category": "Picape",
       "sizeMB": 11.43,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/08-volkswagen-saveiro-summer-97-som-roda.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/08-volkswagen-saveiro-summer-97-som-roda.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/08-volkswagen-saveiro-summer-97-som-roda.rrbcar",
+      "mobileWeight": "pesado",
+      "triangles": 431267,
+      "meshes": 154,
+      "textures": 39
     },
     {
       "id": "15-volkswagen-t-cross",
       "name": "Volkswagen T Cross",
       "author": "SKATERmaker",
       "description": "Volkswagen T Cross convertido para .rrbcar.",
-      "category": "Carro",
+      "category": "SUV",
       "sizeMB": 11.99,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/15-volkswagen-t-cross.jpg",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/15-volkswagen-t-cross.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/15-volkswagen-t-cross.rrbcar",
+      "mobileWeight": "pesado",
+      "triangles": 512706,
+      "meshes": 188,
+      "textures": 27
     },
     {
       "id": "Voyage",
@@ -792,7 +1091,11 @@
       "sizeMB": 5.35,
       "version": "1.0",
       "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/assets/Voyage.png",
-      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Voyage.rrbcar"
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-vehicles/main/cars/Voyage.rrbcar",
+      "mobileWeight": "medio",
+      "triangles": 153299,
+      "meshes": 105,
+      "textures": 52
     }
   ]
 }
